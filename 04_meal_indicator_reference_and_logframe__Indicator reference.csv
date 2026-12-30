@@ -1,0 +1,10 @@
+MEAL Indicator Reference Sheet — WASH case study (synthetic) + satisfaction survey example,,,,,,,,
+Self-directed portfolio example by Yahya M. Abu Shawish. WASH figures from week1-decision-view.md (synthetic partners A–E).,,,,,,,,
+,,,,,,,,
+Indicator,Definition,Formula,Baseline,Target,Disaggregation,Data source,Frequency,Means of verification
+1. Partner reporting completeness,Share of expected partners submitting on time,Partners submitting by deadline ÷ partners expected × 100,"60% (3/5, Nov 2026 synthetic)",≥90% by month 3,"Governorate, partner",5W partner reports,Monthly,Submission log with dates; issue log
+2. Reported coverage vs target,Deduplicated reach as share of agreed target population,Deduplicated reach ÷ target population × 100,"65.5% (36,000/55,000)",≥80% where reporting complete,"Governorate, activity, sex/age if available",5W partner reports,Monthly,Deduplicated dataset; duplicate-removal log
+3. Reports needing correction,Share of received reports with a logged quality issue,Reports with ≥1 issue ÷ distinct reports received × 100,50% (2/4),≤15% by month 3,"Partner, issue type",Issue log,Monthly,Issue log; correction confirmations
+4. Governorate coverage gap,"Lowest governorate coverage among reporting governorates, with unknown areas named",Min governorate coverage (reporting only); non-reporting = unknown,Gaza 45.5% lowest reporting; Rafah unknown,Gap ≤15 pts vs overall,Governorate,5W partner reports,Monthly,Governorate table; follow-up list
+5. Follow-up closure rate,Share of data issues closed before report deadline,Issues closed ÷ issues logged × 100,1 of 2 closed (duplicate removed; code pending),≥90% before close,"Partner, issue type",Issue log,Monthly,Dated closure entries
+6. Beneficiary satisfaction (survey example),Share satisfied/very satisfied (4–5) among valid responses,Responses 4–5 ÷ valid responses × 100,"69.5% (synthetic survey, n=59)",≥75%,"Governorate, sex, assistance type",Satisfaction survey (Kobo),Per distribution,Cleaned dataset; DQ report

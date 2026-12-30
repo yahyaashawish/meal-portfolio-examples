@@ -1,0 +1,17 @@
+Data-Quality Report — Beneficiary Satisfaction Survey (SYNTHETIC portfolio data),,,
+Self-directed portfolio example by Yahya M. Abu Shawish. All 62 records are synthetic; issues were planted deliberately to demonstrate checks. Not NGO employment data.,,,
+,,,
+Check,Count,Detail,Cleaning action
+Exact duplicate household IDs,2,"HH-1005 ×2, HH-1018 ×2","Keep first submission, remove later duplicate; log removal."
+Missing overall satisfaction,1,1 record blank,Exclude from satisfaction denominator; follow up enumerator.
+Missing governorate,1,1 record blank,Exclude from governorate breakdown; do not guess location.
+Age outside 18–110,2,ages 150 and 12,"Flag as entry errors; verify against source, set to missing if unconfirmed."
+Household size > 30,1,hh_size = 45,"Flag outlier; verify, cap only with evidence."
+Future received_date,1,2027-01-15,Constraint in XLSForm (<= today) prevents this at entry.
+Bad household ID format,1,HH100,Regex constraint in XLSForm prevents this at entry.
+,,,
+Headline results after cleaning,,,
+Records received: 62; after de-duplication: 60,,,
+Satisfied or very satisfied (4–5): 69.5% of 59 valid responses,,,
+Know how to submit a complaint: 63.3% of 60,,,
+"Missing is reported as missing/unknown, never as zero or dissatisfied.",,,

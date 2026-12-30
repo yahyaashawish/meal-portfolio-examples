@@ -1,0 +1,8 @@
+Logframe-style summary (synthetic WASH case),,,,
+Level,Statement,Indicators,Means of verification,Assumptions
+Goal,"Affected people in Gaza receive timely WASH assistance based on complete, trustworthy reporting.",Coverage vs target (65.5% baseline),Monthly 5W dataset,Partners can access areas and report safely
+Outcome,"Monthly WASH report is complete, deduplicated and decision-ready before close.",Completeness 60%→90%; correction rate 50%→15%,Submission + issue logs,Partners submit on agreed template
+Output 1,Partner reports collected and validated each month.,Completeness; follow-up closure rate,Submission log,Focal points reachable
+Output 2,"Data-quality issues logged, corrected and documented.",Reports needing correction; closure rate,Issue log,Partners respond to queries
+Output 3,"Governorate gaps identified with unknowns stated, not hidden.",Governorate coverage gap; Rafah unknown until Partner E reports,Governorate table,Target population agreed
+Activities,Collect 5W reports; validate codes/totals; deduplicate; follow up Partner E then D; publish decision view.,,Decision view + datasets,—

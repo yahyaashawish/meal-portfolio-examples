@@ -1,0 +1,19 @@
+list_name,name,label::English (en),label::Arabic (ar)
+yes_no,yes,Yes,نعم
+yes_no,no,No,لا
+governorate,north_gaza,North Gaza,شمال غزة
+governorate,gaza,Gaza,غزة
+governorate,deir_al_balah,Deir al-Balah,دير البلح
+governorate,khan_younis,Khan Younis,خانيونس
+governorate,rafah,Rafah,رفح
+gender,female,Female,أنثى
+gender,male,Male,ذكر
+assistance_type,food_parcel,Food parcel,طرد غذائي
+assistance_type,cash,Cash assistance,مساعدة نقدية
+assistance_type,hygiene_kit,Hygiene kit,حقيبة نظافة
+assistance_type,water,Water trucking,نقل مياه
+likert5,1,1 – Very dissatisfied,1 – غير راضٍ جداً
+likert5,2,2 – Dissatisfied,2 – غير راضٍ
+likert5,3,3 – Neutral,3 – محايد
+likert5,4,4 – Satisfied,4 – راضٍ
+likert5,5,5 – Very satisfied,5 – راضٍ جداً
